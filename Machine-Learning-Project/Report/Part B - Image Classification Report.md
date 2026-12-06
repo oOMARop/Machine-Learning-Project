@@ -210,9 +210,10 @@ The voting ensemble is the best model (91.67%), Logistic Regression and KNN are 
 
 The image tab of the GUI (Streamlit) loads the three saved models, lets the user choose one, and predicts the flower of an uploaded photo with the probability of its prediction; it does not train anything. The first screenshot shows the model selection and the uploaded photo (Logistic Regression, CNN features); the second shows the result for that photo: tulip, with a probability of 99.12%.
 
-![GUI image tab: model selection and uploaded flower photo](images/gui_upload.png)
+<img width="505" height="771" alt="gui screens" src="https://github.com/user-attachments/assets/5dce907c-8da7-4810-bab4-1df26176de4f" />
 
-![GUI image tab: prediction result, tulip with 99.12% probability](images/gui_prediction.png)
+<img width="474" height="530" alt="gui screens 2" src="https://github.com/user-attachments/assets/fb70773a-7ef0-4f8e-b42b-4545f55ade71" />
+
 
 | Team member | Contribution to Part B (images) |
 | --- | --- |
