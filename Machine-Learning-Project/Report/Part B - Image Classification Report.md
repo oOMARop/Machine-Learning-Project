@@ -174,7 +174,8 @@ Every flower has several clusters, which is why accuracy rises when K grows from
 
 Rows are the true classes and columns are the predicted classes; numbers outside the diagonal are mistakes. The largest single confusion of each model is: Logistic Regression, daisy predicted as dandelion (12 images); KNN, rose predicted as tulip (15); K-Means, tulip predicted as rose (27); voting, tulip predicted as rose (10).
 
-![Confusion matrices on the test set: Logistic Regression, KNN, K-Means and Voting, left to right](images/confusion_matrices.png)
+<img width="2260" height="490" alt="confusion_matrices" src="https://github.com/user-attachments/assets/c0f79c6d-c416-46c4-8502-4320d2e17e71" />
+
 
 ## 5. Comparison and discussion
 
