@@ -1,4 +1,4 @@
-## Part B - Image Classification
+# Part B - Image Classification
 # Install with: pip install -r requirements.txt
 
 # Data and numerics
@@ -25,4 +25,4 @@ notebook
 ipykernel
 
 # GUI (replace with the library your GUI uses)
-streamlit 
+streamlit
