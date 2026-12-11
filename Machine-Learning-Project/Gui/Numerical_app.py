@@ -1,20 +1,33 @@
 import joblib
 import streamlit as st
 import pandas as pd
+from pathlib import Path
 
-from main import lin_reg
-
-lin_reg_model_reloaded = joblib.load("models/lin_reg_insurance_model.pkl")
-knn_model_reloaded = joblib.load("models/knn_insurance_model.pkl")
-
-lin_reg = None
-knn = None
 
 st.set_page_config(
     page_title="insurance part numerical",
     page_icon="🏥",
     layout="centered"
 )
+
+
+
+ROOT = Path(__file__).resolve().parent.parent
+
+lin_reg_model_reloaded = joblib.load(
+    ROOT / "Models" / "Numerical" / "lin_reg_insurance_model.pkl"
+)
+
+knn_model_reloaded = joblib.load(
+    ROOT / "Models" / "Numerical" / "knn_insurance_model.pkl"
+)
+
+if "lin_reg" not in st.session_state:
+    st.session_state.lin_reg = None
+
+if "knn" not in st.session_state:
+    st.session_state.knn = None
+
 
 st.title("This is part numerical")
 
@@ -61,8 +74,8 @@ details = pd.DataFrame([{
 
 if details is not None:
     if st.button("Run models"):
-        lin_reg  = lin_reg_model_reloaded.predict(details)
-        knn = knn_model_reloaded.predict(details)
+        st.session_state.lin_reg = lin_reg_model_reloaded.predict(details)
+        st.session_state.knn = knn_model_reloaded.predict(details)
 
 
 
@@ -74,14 +87,15 @@ st.caption("")
 tab_lin_reg, tab_knn = st.tabs(["Liner Regression","KNN"])
 
 with tab_lin_reg:
-    if lin_reg is not None:
-        st.write("Predicted value for linear regression ", lin_reg)
+    if st.session_state.lin_reg is not None:
+        st.write("Predicted value for linear regression ", st.session_state.lin_reg)
         st.success("Value received successfully")
     else:
         st.info("Click Run models to get prediction")
+
 with tab_knn:
-    if knn is not None:
-        st.write("Predicted value for KNN ", knn)
+    if st.session_state.knn is not None:
+        st.write("Predicted value for KNN ", st.session_state.knn)
         st.success("Value received successfully")
     else:
         st.info("Click Run models to get prediction")
