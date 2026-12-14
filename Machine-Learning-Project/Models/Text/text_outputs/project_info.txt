@@ -1,0 +1,8 @@
+Total Messages: 5060
+Training: 3542
+Validation: 759
+Testing: 759
+Vocabulary Size: 6328
+Scikit-learn Version: 1.6.1
+Labels: ham, spam
+Vectorizer: TfidfVectorizer (default parameters)
