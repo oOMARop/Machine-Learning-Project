@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 sys.path.insert(
-    0, str(ROOT / "part_c_text" / "preprocessing")
+    0, str(ROOT / "Text" / "preprocessing")
 )
 
 from text_cleaning import clean_text
