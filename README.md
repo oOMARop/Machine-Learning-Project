@@ -153,8 +153,5 @@ These screenshots show **separate Streamlit apps**, not an already integrated ap
 
 ## Documentation
 
-See `ML_Project_Documentation_Updated.docx` (provided separately) for the detailed compliance review, model tables, outstanding issues and additional figure captions.
+See `ML_Project_Documentation.pdf` (provided separately) for the detailed compliance review, model tables, outstanding issues and additional figure captions.
 
-## Credits
-
-Team members, IDs, and per-member contributions should be entered by the team leader using the verified contribution records; no names are fabricated here.
