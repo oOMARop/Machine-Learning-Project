@@ -110,47 +110,6 @@ The standalone text GUI uses **Linear SVM and the matching persisted TF-IDF vect
 
 The EDA chart shows average message lengths of **23.7 words (spam)** and **14.2 words (ham)**, measured on the 5,169 messages after *exact duplicate removal*, before subsequent text-cleaning deletions.
 
-## Screenshots / evidence
-
-The following images were provided by the team and are stored under [`docs/screenshots/`](docs/screenshots/).
-
-### Exploratory analysis and text-model comparison
-
-![Text EDA](docs/screenshots/text_eda.png)
-
-![Text model comparison](docs/screenshots/text_model_comparison.png)
-
-![Text confusion matrices comparison](docs/screenshots/text_confusion_comparison.png)
-
-Individual confusion matrices: [Logistic Regression](docs/screenshots/text_logistic_cm.png) · [Linear SVM](docs/screenshots/text_svm_cm.png)
-
-### Streamlit GUI examples
-
-| Numerical Regression | Numerical KNN |
-|---|---|
-| ![Numerical linear](docs/screenshots/numerical_gui_linear.png) | ![Numerical KNN](docs/screenshots/numerical_gui_knn.png) |
-
-| Text spam prediction | Text ham prediction |
-|---|---|
-| ![Text spam](docs/screenshots/text_gui_spam.png) | ![Text ham](docs/screenshots/text_gui_ham.png) |
-
-| Flower Logistic Regression | Flower KNN | Flower K-Means |
-|---|---|---|
-| ![Flower LR](docs/screenshots/image_gui_logistic.png) | ![Flower KNN](docs/screenshots/image_gui_knn.png) | ![Flower KM](docs/screenshots/image_gui_kmeans.png) |
-
-These screenshots show **separate Streamlit apps**, not an already integrated app with three top-level tabs. A demonstrated example prediction is not a substitute for full end-to-end testing.
-
-## Known issues and pre-submission checks
-
-- **GUI integration:** Only three separate `Gui/*_app.py` entrypoints were verified. If the instructor expects a tab per part, build and test a single combined launcher and capture each tab with a prediction.
-- **Text GUI path:** Ensure `Gui/text_app.py` imports `Text/preprocessing/text_cleaning.py` and loads the saved models using paths matching the repository's actual case-sensitive names.
-- **Image data access:** The Google Drive folder download was observed to fail for individual files with `gdown`. Verify all five image classes are present and sufficiently populated before retraining.
-- **Version compatibility:** Align scikit-learn versions between saved pipeline artifacts and runtime; avoid re-serializing incompatible artifacts without retraining/verification.
-- **Numerical reports:** Reconcile test metrics and explain KNN `k` choice using validation, not test results.
-- **Reproducibility:** Fix random seeds, use stratified splits for classification, fit preprocessors on training data only, tune on validation, and only use the test set for final evaluation.
-- **Deliverables:** Complete the cover sheet, member contribution table, clean `requirements.txt`, and team-specific Git history. Exclude `.venv/`, caches, and temporary downloads from the committed repository.
-- **Academic-integrity rules:** Follow the course's rules regarding independent work and explain every submitted code line during discussion.
-
 ## Documentation
 
 See `ML_Project_Documentation.pdf` (provided separately) for the detailed compliance review, model tables, outstanding issues and additional figure captions.
