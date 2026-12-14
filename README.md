@@ -112,5 +112,5 @@ The EDA chart shows average message lengths of **23.7 words (spam)** and **14.2 
 
 ## Documentation
 
-See `ML_Project_Documentation.pdf` (provided separately) for the detailed compliance review, model tables, outstanding issues and additional figure captions.
+See `report/ML_Project_Report.pdf` (provided separately) for the detailed compliance review, model tables, outstanding issues and additional figure captions.
 
